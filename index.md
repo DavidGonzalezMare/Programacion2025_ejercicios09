@@ -1,4 +1,5 @@
-![Union europea](./images/imagen01.jpeg)  ![Generalitat](./images/generalitatn.png)                                   ![Mare Nostrum](./images/imagen03.png)
+![Generalitat](./images/generalitat.png) ![Calidad](./images/calidad.png) &nbsp;&nbsp;![Union europea](./images/unioneuropea.png) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  ![Mare Nostrum](./images/iesmarenostrum.png)
+
 
 <br>
 
@@ -41,7 +42,7 @@ Vamos a **añadir el campo dni** a la tabla para que guardemos también ese dato
 
 El menú puede tener las siguientes opciones:
 
-![Ejercicio2](./images/imagen02.png)
+![Ejercicio2](./images/imagen02.jpg)
 
 
 <br>
