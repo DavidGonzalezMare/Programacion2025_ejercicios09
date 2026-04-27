@@ -123,6 +123,73 @@ Añadir unos botones que permitan navegar por los elementos del ListBox (Primero
 
 <br>
 
+No es necesario implementar todos los apartados.
+
+
+## Ejercicio Integrador 6. 
+
+Vamos a ampliar el ejercicio 5 (os recomiendo hacer una copia del mismo), para que nuestra aplicación pueda gestionar los cursos del centro escolar, así como sus estudiantes.
+
+Tendremos una nueva tabla `courses` en Supabase que tendrá los campos `id`, `name` y `hours`. 
+
+Por otro lado la tabla `students` tendrá un nuevo campo `id_course` que será una clave ajena al campo `id` de `courses`, y que nos permitirá reflejar la relación **1 a N** entre `courses` y `students`.
+
+<br>
+
+### Primera parte. Formulario de Cursos (1 p.)
+
+Nuestra aplicación tendrá como pantalla inicial un simple formulario en el que tendremos dos botones:
+
+![Ejercicio6a](./images/imagen06a.jpg)
+
+Al pulsar sobre el botón **Gestión Alumnos** nos aparecerá el formulario que hemos ido trabajando en el ejercicio 5, en el que gestionamos la lista de todos los alumnos del centro:
+
+![Ejercicio6b](./images/imagen06b.jpg)
+
+<br>
+
+Al pulsar el botón de **Gestión Cursos** nos aparecerá el siguiente formulario que nos permite gestionar la creación, edición y eliminación de cursos de nuestro centro.
+
+![Ejercicio6c](./images/imagen06c.jpg)
+
+<br>
+
+### Segunda parte. Asignación de alumnos a cursos. (1p.)
+
+Vamos a gestionar ahora la asignación de alumnos para cursos.
+
+Esto, de momento, lo vamos a hacer en el formulario de Añadir/Editar Alumno.  
+En ese formulario vamos a añadir un ComboBox que nos va a permitir seleccionar o mostrar el curso al que pertenece el alumno. 
+
+Vemos en el siguiente vídeo el funcionamiento descrito:
+
+[Vídeo](https://gvaedu-my.sharepoint.com/:v:/g/personal/d_gonzalezarco_edu_gva_es/IQAKkYnzHLpnTrDloOXj2rROAe19pUv5uVWwp852X2KW25s)
+
+<br>
+
+### Tercera parte. Mejora del formulario de cursos. (1p.)
+
+Vamos a desarrollar una mejora en el formulario de cursos, que nos permita, cada vez que seleccionamos un curso, mostrar en otro listBox los alumnos pertenecientes a ese curso:
+
+![Ejercicio6d](./images/imagen06d.jpg)
+
+<br>
+
+Además, podemos añadir dos botones mas.  
+
+- Un botón que nos permitirá "desmatricular" a un alumno de un curso. Al pulsarlo preguntaremos si estamos seguros y ese alumno pasará a no estar asignado a ningún curso.
+
+- Un botón que nos permitirá matricular a un alumno al curso. Nos aparecerá un formulario con la lista total de alumnos y podremos "matricularlo".
+
+![Ejercicio6e](./images/imagen06e.jpg)
+
+<br>
+
+Aquí os dejo un vídeo con el funcionamiento final de este ejercicio 6. 
+
+[Vídeo apartado 3](https://gvaedu-my.sharepoint.com/:v:/g/personal/d_gonzalezarco_edu_gva_es/IQCD_IVF-YIZS6TRXlTReEb2Abt2K5X-iUNRzVJ8OysU0fE)
+
+No es necesario implementar todos los apartados.
 
 
 
